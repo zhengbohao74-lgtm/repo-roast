@@ -1,0 +1,56 @@
+{
+  "name": "reporoast",
+  "version": "0.1.0",
+  "description": "A Lighthouse-style first 10 seconds score for GitHub repositories.",
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "license": "MIT",
+  "author": "RepoRoast contributors",
+  "homepage": "https://github.com/zhengbohao74-lgtm/repo-roast#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhengbohao74-lgtm/repo-roast.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zhengbohao74-lgtm/repo-roast/issues"
+  },
+  "keywords": [
+    "github",
+    "readme",
+    "repository",
+    "audit",
+    "score",
+    "cli",
+    "open-source",
+    "developer-tools"
+  ],
+  "bin": {
+    "repo-roast": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "start": "node dist/cli.js",
+    "dev": "npm run build && node dist/cli.js",
+    "prepack": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

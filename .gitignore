@@ -1,0 +1,9 @@
+node_modules/
+dist/
+work/
+.codex-gpt-consult/
+coverage/
+.env
+.DS_Store
+repo-roast-output/
+*.tgz
